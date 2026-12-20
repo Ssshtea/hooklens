@@ -1,0 +1,49 @@
+{
+  "name": "Razorpay Payment Captured",
+  "provider": "Razorpay",
+  "event": "payment.captured",
+  "description": "Simulates a successful INR payment capture webhook from Razorpay.",
+  "method": "POST",
+  "headers": {
+    "Content-Type": "application/json",
+    "X-Razorpay-Event-Id": "evt_P4k8m2x9LqR1vN",
+    "X-Razorpay-Signature": "9f8c2a1b4e7d6c5a3f2e1d0c9b8a7f6e5d4c3b2a1f0e9d8c7b6a5f4e3d2c1b0a",
+    "User-Agent": "Razorpay-Webhook/1.0"
+  },
+  "body": {
+    "entity": "event",
+    "account_id": "acc_HL9mK2pQ7xR3vT",
+    "event": "payment.captured",
+    "contains": ["payment"],
+    "payload": {
+      "payment": {
+        "entity": {
+          "id": "pay_P4k8m1w3ZaB8cD",
+          "entity": "payment",
+          "amount": 149900,
+          "currency": "INR",
+          "status": "captured",
+          "order_id": "order_P4k8l9y2XzA7bC",
+          "invoice_id": null,
+          "international": false,
+          "method": "upi",
+          "amount_refunded": 0,
+          "refund_status": null,
+          "captured": true,
+          "description": "HookLens Pro Annual Subscription",
+          "vpa": "arjun.mehta@okaxis",
+          "email": "arjun.mehta@example.com",
+          "contact": "+919876543210",
+          "notes": {
+            "workspace": "acme-devtools",
+            "plan": "pro_annual"
+          },
+          "fee": 2998,
+          "tax": 457,
+          "created_at": 1766237000
+        }
+      }
+    },
+    "created_at": 1766237001
+  }
+}

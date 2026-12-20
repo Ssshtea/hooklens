@@ -1,0 +1,49 @@
+{
+  "name": "Stripe Invoice Paid",
+  "provider": "Stripe",
+  "event": "invoice.payment_succeeded",
+  "description": "Simulates a Stripe subscription renewal payment event.",
+  "method": "POST",
+  "headers": {
+    "Content-Type": "application/json",
+    "Stripe-Signature": "t=1766237010,v1=6a9f3e2c1b8d4a7e5c2f9a8b7d6e5f4c3a2b1c0d9e8f7a6b5c4d3e2f1a0b9c8d",
+    "User-Agent": "Stripe/1.0 (+https://stripe.com/docs/webhooks)"
+  },
+  "body": {
+    "id": "evt_1QkX92LkdIwHu7ixN4mP8sQr",
+    "object": "event",
+    "api_version": "2024-12-18.acacia",
+    "created": 1766237010,
+    "type": "invoice.payment_succeeded",
+    "livemode": false,
+    "data": {
+      "object": {
+        "id": "in_1QkX91LkdIwHu7ixT2kM7vWz",
+        "object": "invoice",
+        "amount_due": 4900,
+        "amount_paid": 4900,
+        "amount_remaining": 0,
+        "billing_reason": "subscription_cycle",
+        "currency": "usd",
+        "customer": "cus_RG4mK8pL2xQ9vN",
+        "customer_email": "billing@acme-labs.dev",
+        "customer_name": "Acme Labs Inc.",
+        "hosted_invoice_url": "https://invoice.stripe.com/i/acct_test/test_example",
+        "number": "ACME-2026-0042",
+        "paid": true,
+        "status": "paid",
+        "subscription": "sub_1QjK82LkdIwHu7ixH9pR2cTx",
+        "lines": {
+          "data": [
+            {
+              "description": "1 × HookLens Team Plan (at $49.00 / month)",
+              "amount": 4900,
+              "currency": "usd",
+              "quantity": 1
+            }
+          ]
+        }
+      }
+    }
+  }
+}
