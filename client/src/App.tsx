@@ -238,9 +238,13 @@ export default function App() {
         !event.metaKey &&
         !event.altKey
       ) {
-        event.preventDefault();
-        searchInputRef.current?.focus();
-        return;
+        const searchInput = searchInputRef.current;
+
+        if (searchInput && searchInput.offsetParent !== null) {
+          event.preventDefault();
+          searchInput.focus();
+          return;
+        }
       }
 
       if (requests.length === 0) return;
